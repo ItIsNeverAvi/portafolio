@@ -151,3 +151,18 @@ section{
     font-family: 'Times New Roman', Times, serif;
     display: block;
 }
+footer{
+    background-color: rgba(85, 107, 47, 0.685);
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 10px;
+    float: inline-start;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 7px;
+    box-shadow: 3px 3px 5px;
+}
+.igdeavi{
+    text-decoration: none;
+    color: rgba(0, 100, 0, 0.74);
+}
