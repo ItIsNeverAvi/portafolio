@@ -24,7 +24,7 @@ nav{
     border-color: hsla(0, 0%, 0%, 0.835);
 }
 header{
-    background-image: url(./images/banner.png);
+    background-image: url(../images/banner.png);
     background-position: center;
     margin-bottom: 10px;
     background-color: #4ec031d5;
