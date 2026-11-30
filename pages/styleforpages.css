@@ -25,7 +25,6 @@ nav{
 }
 header{
     background-image: url(./images/banner.png);
-    background-size: cover;
     background-position: center;
     margin-bottom: 10px;
     background-color: #4ec031d5;
